@@ -22,9 +22,9 @@ Opened the terminal and ran `top` to monitor real-time processes, where a proces
 top
 ```
 
-![Screenshot 1](1-terminal-top-yes.png)
+![Screenshot 1](screenshots/1-terminal-top-yes.png)
 
-![Screenshot 2](2-yes-system-monitor.png)
+![Screenshot 2](screenshots/2-yes-system-monitor.png)
 
 ---
 
@@ -40,11 +40,11 @@ kill 3036
 ps aux | grep yes
 ```
 
-![Screenshot 3](3-kill-yes.png)
+![Screenshot 3](screenshots/3-kill-yes.png)
 
-![Screenshot 4](4-ps-aux.png)
+![Screenshot 4](screenshots/4-ps-aux.png)
 
-![Screenshot 5](5-kill-confirmed.png)
+![Screenshot 5](screenshots/5-kill-confirmed.png)
 
 ---
 
